@@ -42,3 +42,8 @@ Antes da construção dos visuais, as bases passaram por etapas de limpeza e pad
    - **Modelagem DAX:** Criação da coluna calculada `Lucro = Vendas[Valor Venda] - Vendas[Custo Envio]` na tabela fato `Vendas`.
    - **Visual:** Gráfico de Rosca (`Média de Lucro por Categoria`).
 
+5. **Qual foi o comportamento da margem de lucro ao longo do tempo? Considere a margem de lucro como o lucro dividido pelo valor venda.**
+   - **Resultado:** A margem de lucro apresenta comportamento cíclico e tendência de crescimento ao longo do ano (partindo de **33 Mil** em Jan/2011, atingindo pico intermediário de **81 Mil** em Jun/2011, recuando para **43 Mil** em Jul/2011 e alcançando o maior patamar em Dez/2011 com **113 Mil** no recorte filtrado de 2011).
+   - **Modelagem DAX:** Criação da coluna calculada `Margem Lucro = ROUND(DIVIDE(Vendas[Lucro], Vendas[Valor Venda]) * 100, 2)` na tabela fato `Vendas`.
+   - **Visual:** Gráfico de Linhas (`Comportamento da Margem de Lucro ao Longo do Tempo`).
+
