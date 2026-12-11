@@ -33,3 +33,7 @@ Antes da construção dos visuais, as bases passaram por etapas de limpeza e pad
    - **Resultado:** O mercado **APAC** apresentou o maior custo médio de envio (**29,14**), seguido de perto por **US** (**28,94**), **EU** (**27,84**) e **LATAM** (**26,46**). Os menores custos médios ficaram com **Africa** (**19,44**), **Canada** (**17,78**) e **EMEA** (**17,48**).
    - **Visual:** Gráfico Treemap (`Maior Custo Médio de Envio`).
 
+3. **A empresa tem como objetivo (meta) manter uma média de 350 para o valor de venda todos os meses. Mostre um indicador (KPI) com o valor médio de venda. A empresa ficou abaixo ou acima da meta no mês de Abril/2014?**
+   - **Resultado:** A empresa ficou **abaixo da meta**, registrando um valor médio de venda de **229,62** em Abril/2014 frente ao objetivo estipulado de **350,00**.
+   - **Visual:** Gráfico de Medidor/Indicador (`Média de Valor Venda`) combinado com segmentações de dados por **Ano** e **Mês**.
+
