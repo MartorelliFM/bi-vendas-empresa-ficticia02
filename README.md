@@ -37,3 +37,8 @@ Antes da construção dos visuais, as bases passaram por etapas de limpeza e pad
    - **Resultado:** A empresa ficou **abaixo da meta**, registrando um valor médio de venda de **229,62** em Abril/2014 frente ao objetivo estipulado de **350,00**.
    - **Visual:** Gráfico de Medidor/Indicador (`Média de Valor Venda`) combinado com segmentações de dados por **Ano** e **Mês**.
 
+4. **Considere que o lucro é equivalente a: valor venda - custo envio. Qual categoria de produto apresentou maior lucro médio?**
+   - **Resultado:** A categoria **Tecnologia** apresentou o maior lucro médio (registrando **412,69** ou **50,29%** no recorte de Abril/2014), seguida por **Móveis** (**297,93** / **36,31%**) e **Material de Escritório** (**111,04** / **13,53%**).
+   - **Modelagem DAX:** Criação da coluna calculada `Lucro = Vendas[Valor Venda] - Vendas[Custo Envio]` na tabela fato `Vendas`.
+   - **Visual:** Gráfico de Rosca (`Média de Lucro por Categoria`).
+
