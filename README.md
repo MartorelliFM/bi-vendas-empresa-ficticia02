@@ -29,3 +29,7 @@ Antes da construção dos visuais, as bases passaram por etapas de limpeza e pad
    - **Resultado:** O valor total de vendas acumulado foi de **12,6 milhões**, distribuído entre **Classe Padrão** (**7,6 Mi**), **Segunda Classe** (**2,6 Mi**), **Primeira Classe** (**1,8 Mi**) e **Mesmo Dia** (**0,7 Mi**).
    - **Visual:** Gráfico de Cascata (`Total de Vendas por Modo de Envio`).
 
+2. **Quais mercados tiveram o maior custo médio de envio dos produtos vendidos?**
+   - **Resultado:** O mercado **APAC** apresentou o maior custo médio de envio (**29,14**), seguido de perto por **US** (**28,94**), **EU** (**27,84**) e **LATAM** (**26,46**). Os menores custos médios ficaram com **Africa** (**19,44**), **Canada** (**17,78**) e **EMEA** (**17,48**).
+   - **Visual:** Gráfico Treemap (`Maior Custo Médio de Envio`).
+
